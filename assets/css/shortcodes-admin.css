@@ -1,0 +1,609 @@
+/**
+ * Styles pour l'administration des shortcodes GPX Maps
+ * Style wireframe : noir, gris, blanc, sans border-radius
+ */
+
+/* Container principal */
+.wp-gpx-maps-shortcodes-container {
+    max-width: 1200px;
+    margin: 0;
+}
+
+/* Sections */
+.wp-gpx-maps-section {
+    background: #ffffff;
+    border: 1px solid #000000;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.wp-gpx-maps-section h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #000000;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 10px;
+}
+
+/* Générateur de shortcode */
+#wp-gpx-maps-shortcode-generator {
+    margin-bottom: 20px;
+}
+
+/* Affichage du shortcode généré */
+.shortcode-display {
+    background: #f8f8f8;
+    border: 1px solid #000000;
+    padding: 20px;
+}
+
+.shortcode-code {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    background: #ffffff;
+    border: 1px solid #000000;
+    padding: 15px;
+}
+
+.shortcode-code code {
+    flex-grow: 1;
+    background: #f0f0f0;
+    padding: 10px;
+    border: 1px solid #000000;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    color: #000000;
+    word-break: break-all;
+}
+
+#copy-shortcode {
+    background: #ffffff !important;
+    border: 1px solid #000000 !important;
+    color: #000000 !important;
+    padding: 8px 15px !important;
+    font-size: 12px !important;
+    white-space: nowrap;
+}
+
+#copy-shortcode:hover {
+    background: #f0f0f0 !important;
+}
+
+.shortcode-description h4 {
+    margin: 0 0 10px 0;
+    color: #000000;
+}
+
+.shortcode-description p {
+    margin: 0;
+    color: #666666;
+    font-style: italic;
+}
+
+/* Prévisualisation */
+#shortcode-preview-content {
+    background: #ffffff;
+    border: 1px solid #000000;
+    padding: 20px;
+    min-height: 200px;
+}
+
+#shortcode-preview-content .loading {
+    text-align: center;
+    padding: 40px;
+    color: #666666;
+    font-style: italic;
+}
+
+#shortcode-preview-content .error {
+    text-align: center;
+    padding: 40px;
+    color: #000000;
+    background: #fff0f0;
+    border: 1px solid #000000;
+}
+
+/* Documentation des shortcodes */
+.shortcode-doc-item {
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #000000;
+}
+
+.shortcode-doc-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.shortcode-doc-item h3 {
+    color: #000000;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.shortcode-doc-item > p {
+    color: #666666;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.shortcode-doc-item h4 {
+    color: #000000;
+    margin: 20px 0 10px 0;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Tableau des paramètres */
+.shortcode-params-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background: #ffffff;
+    border: 1px solid #000000;
+}
+
+.shortcode-params-table thead {
+    background: #f0f0f0;
+}
+
+.shortcode-params-table th {
+    padding: 12px 8px;
+    text-align: left;
+    border-bottom: 1px solid #000000;
+    border-right: 1px solid #000000;
+    color: #000000;
+    font-weight: bold;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.shortcode-params-table th:last-child {
+    border-right: none;
+}
+
+.shortcode-params-table td {
+    padding: 10px 8px;
+    border-bottom: 1px solid #000000;
+    border-right: 1px solid #000000;
+    color: #000000;
+    font-size: 12px;
+    vertical-align: top;
+}
+
+.shortcode-params-table td:last-child {
+    border-right: none;
+}
+
+.shortcode-params-table tr:last-child td {
+    border-bottom: none;
+}
+
+.shortcode-params-table code {
+    background: #f0f0f0;
+    padding: 2px 4px;
+    border: 1px solid #000000;
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    color: #000000;
+}
+
+/* Exemples de shortcodes */
+.shortcode-examples {
+    background: #f8f8f8;
+    border: 1px solid #000000;
+    padding: 15px;
+}
+
+.shortcode-examples .example {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #000000;
+}
+
+.shortcode-examples .example:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.shortcode-examples .example strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #000000;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.shortcode-examples .example code {
+    display: block;
+    background: #ffffff;
+    padding: 10px;
+    border: 1px solid #000000;
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+    color: #000000;
+    word-break: break-all;
+    white-space: pre-wrap;
+}
+
+/* Formulaires */
+.form-table th {
+    color: #000000;
+    font-weight: bold;
+    width: 200px;
+}
+
+.form-table input[type="text"],
+.form-table input[type="number"],
+.form-table input[type="color"],
+.form-table select {
+    border: 1px solid #000000;
+    background: #ffffff;
+    color: #000000;
+    padding: 5px 8px;
+    font-size: 12px;
+}
+
+.form-table input[type="text"]:focus,
+.form-table input[type="number"]:focus,
+.form-table input[type="color"]:focus,
+.form-table select:focus {
+    border-color: #000000;
+    box-shadow: 0 0 0 1px #000000;
+    outline: none;
+}
+
+.form-table input[type="checkbox"] {
+    border: 1px solid #000000;
+    background: #ffffff;
+    margin-right: 5px;
+}
+
+.form-table input[type="checkbox"]:checked {
+    background: #000000;
+}
+
+/* Description des champs */
+.description {
+    color: #666666;
+    font-size: 11px;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+/* Boutons */
+.button {
+    background: #ffffff !important;
+    border: 1px solid #000000 !important;
+    color: #000000 !important;
+    padding: 8px 15px !important;
+    font-size: 12px !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+    cursor: pointer !important;
+}
+
+.button:hover {
+    background: #f0f0f0 !important;
+}
+
+.button-primary {
+    background: #000000 !important;
+    color: #ffffff !important;
+}
+
+.button-primary:hover {
+    background: #333333 !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .shortcode-code {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+    
+    .shortcode-code code {
+        font-size: 11px;
+    }
+    
+    .shortcode-params-table {
+        font-size: 10px;
+    }
+    
+    .shortcode-params-table th,
+    .shortcode-params-table td {
+        padding: 8px 4px;
+        font-size: 10px;
+    }
+    
+    .shortcode-examples .example code {
+        font-size: 10px;
+    }
+    
+    .form-table th {
+        width: auto;
+        display: block;
+        margin-bottom: 5px;
+    }
+    
+    .form-table td {
+        display: block;
+        margin-bottom: 15px;
+    }
+}
+
+/* États de chargement et d'erreur */
+.loading {
+    text-align: center;
+    padding: 40px;
+    color: #666666;
+    font-style: italic;
+}
+
+.error {
+    text-align: center;
+    padding: 20px;
+    color: #000000;
+    background: #fff0f0;
+    border: 1px solid #000000;
+    margin: 10px 0;
+}
+
+.success {
+    text-align: center;
+    padding: 20px;
+    color: #000000;
+    background: #f0f8f0;
+    border: 1px solid #000000;
+    margin: 10px 0;
+}
+
+/* Amélioration de l'accessibilité */
+button:focus,
+input:focus,
+select:focus {
+    outline: 2px solid #000000;
+    outline-offset: 1px;
+}
+
+/* Animation pour les transitions */
+.shortcode-display {
+    transition: all 0.3s ease;
+}
+
+#shortcode-preview-content {
+    transition: all 0.2s ease;
+}
+
+/* Styles pour les notifications */
+.wp-gpx-maps-notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 15px 20px;
+    border: 1px solid #000000;
+    background: #ffffff;
+    color: #000000;
+    z-index: 9999;
+    max-width: 300px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.wp-gpx-maps-notification.success {
+    background: #f0f8f0;
+}
+
+.wp-gpx-maps-notification.error {
+    background: #fff0f0;
+}
+
+/* Styles pour les icônes dans les sélecteurs */
+.icon-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.icon-preview-small {
+    width: 16px;
+    height: 16px;
+    background: #007cba;
+    border: 1px solid #000000;
+    display: inline-block;
+}
+
+/* Styles pour les conteneurs de prévisualisation */
+.preview-container {
+    border: 1px solid #000000;
+    padding: 20px;
+    background: #ffffff;
+    margin: 10px 0;
+}
+
+.preview-container h4 {
+    margin: 0 0 15px 0;
+    color: #000000;
+    border-bottom: 1px solid #000000;
+    padding-bottom: 5px;
+}
+
+/* Styles pour les exemples interactifs */
+.interactive-example {
+    background: #f8f8f8;
+    border: 1px solid #000000;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+.interactive-example h5 {
+    margin: 0 0 10px 0;
+    color: #000000;
+    font-size: 14px;
+}
+
+.interactive-example .example-output {
+    background: #ffffff;
+    border: 1px solid #000000;
+    padding: 10px;
+    margin-top: 10px;
+    min-height: 100px;
+}
+
+/* Styles pour la documentation avancée */
+.advanced-usage {
+    background: #f0f0f0;
+    border: 1px solid #000000;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.advanced-usage h4 {
+    margin: 0 0 10px 0;
+    color: #000000;
+    font-size: 14px;
+}
+
+.advanced-usage ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.advanced-usage li {
+    margin-bottom: 5px;
+    color: #000000;
+    font-size: 12px;
+}
+
+/* Styles pour les notes et avertissements */
+.note {
+    background: #f8f8f8;
+    border-left: 3px solid #000000;
+    padding: 10px 15px;
+    margin: 15px 0;
+}
+
+.note strong {
+    color: #000000;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.note p {
+    margin: 5px 0 0 0;
+    color: #666666;
+    font-size: 12px;
+}
+
+.warning {
+    background: #fff0f0;
+    border-left: 3px solid #000000;
+    padding: 10px 15px;
+    margin: 15px 0;
+}
+
+.warning strong {
+    color: #000000;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.warning p {
+    margin: 5px 0 0 0;
+    color: #000000;
+    font-size: 12px;
+}
+
+/* Styles pour le multiselect */
+.multiselect-container {
+    position: relative;
+    width: 100%;
+}
+
+.multiselect-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.multiselect-toggle {
+    background: #ffffff !important;
+    border: 1px solid #000000 !important;
+    color: #000000 !important;
+    padding: 8px 15px !important;
+    font-size: 14px !important;
+    cursor: pointer;
+}
+
+.multiselect-toggle:hover {
+    background: #f0f0f0 !important;
+}
+
+.selected-count {
+    font-size: 12px;
+    color: #666666;
+    font-style: italic;
+}
+
+.multiselect-options {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    border: 1px solid #000000;
+    border-top: none;
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1000;
+}
+
+.multiselect-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.multiselect-option:last-child {
+    border-bottom: none;
+}
+
+.multiselect-option:hover {
+    background: #f8f8f8;
+}
+
+.multiselect-option input[type="checkbox"] {
+    margin: 0;
+    width: 16px;
+    height: 16px;
+}
+
+.multiselect-option span {
+    flex-grow: 1;
+    font-size: 14px;
+    color: #000000;
+}
+
+/* Responsive pour le multiselect */
+@media (max-width: 768px) {
+    .multiselect-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .multiselect-options {
+        position: static;
+        border-top: 1px solid #000000;
+        margin-top: 5px;
+    }
+} 

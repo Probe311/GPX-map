@@ -1,0 +1,32 @@
+# Logs
+*.log
+logs/
+
+# Environment / secrets
+.env
+.env.*
+
+# WP runtime (if you accidentally keep any)
+wp-config.php
+uploads/
+
+# Keys / certs
+*.key
+*.pem
+*.crt
+*.p12
+
+# Archives
+*.zip
+*.tar.gz
+*.tgz
+
+# GPX files (track data) - not part of the plugin source
+*.gpx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

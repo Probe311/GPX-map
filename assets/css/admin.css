@@ -1,0 +1,326 @@
+/**
+ * Styles pour l'administration GPX Maps
+ */
+
+/* Conteneur principal */
+.wp-gpx-maps-container {
+    max-width: 1200px;
+    margin: 20px 0;
+}
+
+/* Sections */
+.wp-gpx-maps-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.wp-gpx-maps-section h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    color: #23282d;
+}
+
+/* Formulaire d'upload */
+#wp-gpx-maps-upload-form {
+    margin-bottom: 0;
+}
+
+#wp-gpx-maps-upload-form .form-table th {
+    width: 200px;
+    padding: 15px 10px 15px 0;
+}
+
+#wp-gpx-maps-upload-form .form-table td {
+    padding: 15px 10px;
+}
+
+/* Liste des tracés */
+.track-item {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.track-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.track-header h3 {
+    margin: 0;
+    color: #23282d;
+}
+
+.track-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.track-details {
+    background: #fff;
+    padding: 15px;
+    border-radius: 3px;
+    border: 1px solid #e5e5e5;
+}
+
+.track-details p {
+    margin: 5px 0;
+    color: #666;
+}
+
+.color-preview {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+/* Formulaire d'édition */
+.track-edit-form {
+    background: #fff;
+    padding: 15px;
+    border-radius: 3px;
+    border: 1px solid #e5e5e5;
+    margin-top: 10px;
+}
+
+.track-edit-form .form-table th {
+    width: 150px;
+    padding: 10px 10px 10px 0;
+}
+
+.track-edit-form .form-table td {
+    padding: 10px;
+}
+
+/* Boutons */
+.button {
+    margin-right: 5px;
+}
+
+.edit-track-btn {
+    background: #0073aa;
+    border-color: #0073aa;
+    color: #fff;
+}
+
+.edit-track-btn:hover {
+    background: #005a87;
+    border-color: #005a87;
+}
+
+.delete-track-btn {
+    background: #dc3232;
+    border-color: #dc3232;
+    color: #fff;
+}
+
+.delete-track-btn:hover {
+    background: #a00;
+    border-color: #a00;
+}
+
+.download-track-btn {
+    background: #0073aa;
+    border-color: #0073aa;
+    color: #fff;
+}
+
+.download-track-btn:hover {
+    background: #005a87;
+    border-color: #005a87;
+}
+
+.download-track-btn:disabled {
+    background: #ccc;
+    border-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+}
+
+.save-track-btn {
+    background: #46b450;
+    border-color: #46b450;
+    color: #fff;
+}
+
+.save-track-btn:hover {
+    background: #389a43;
+    border-color: #389a43;
+}
+
+.cancel-edit-btn {
+    background: #f7f7f7;
+    border-color: #ccc;
+    color: #555;
+}
+
+.cancel-edit-btn:hover {
+    background: #f1f1f1;
+    border-color: #999;
+}
+
+/* Indicateur de chargement */
+.loading {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+
+.loading::before {
+    content: '';
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-right: 10px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Messages d'état */
+.wp-gpx-maps-message {
+    padding: 10px 15px;
+    margin: 10px 0;
+    border-radius: 3px;
+    border-left: 4px solid;
+}
+
+.wp-gpx-maps-message.success {
+    background: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+}
+
+.wp-gpx-maps-message.error {
+    background: #f8d7da;
+    border-color: #dc3545;
+    color: #721c24;
+}
+
+.wp-gpx-maps-message.warning {
+    background: #fff3cd;
+    border-color: #ffc107;
+    color: #856404;
+}
+
+.wp-gpx-maps-message.info {
+    background: #d1ecf1;
+    border-color: #17a2b8;
+    color: #0c5460;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .track-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .track-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+    
+    .wp-gpx-maps-section {
+        padding: 15px;
+    }
+    
+    #wp-gpx-maps-upload-form .form-table th,
+    .track-edit-form .form-table th {
+        width: 100%;
+        display: block;
+        padding-bottom: 5px;
+    }
+    
+    #wp-gpx-maps-upload-form .form-table td,
+    .track-edit-form .form-table td {
+        display: block;
+        padding-top: 5px;
+        padding-bottom: 15px;
+    }
+}
+
+/* Améliorations pour l'accessibilité */
+.track-item:focus-within {
+    outline: 2px solid #0073aa;
+    outline-offset: 2px;
+}
+
+.button:focus {
+    outline: 2px solid #0073aa;
+    outline-offset: 2px;
+}
+
+/* Styles pour les tableaux de données */
+.wp-gpx-maps-data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+.wp-gpx-maps-data-table th,
+.wp-gpx-maps-data-table td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.wp-gpx-maps-data-table th {
+    background: #f9f9f9;
+    font-weight: 600;
+}
+
+.wp-gpx-maps-data-table tr:hover {
+    background: #f5f5f5;
+}
+
+/* Styles pour les statistiques */
+.track-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.stat-item {
+    background: #fff;
+    padding: 15px;
+    border-radius: 4px;
+    border: 1px solid #e5e5e5;
+    text-align: center;
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0073aa;
+    display: block;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #666;
+    text-transform: uppercase;
+    margin-top: 5px;
+} 
